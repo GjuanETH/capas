@@ -9,7 +9,7 @@
             "name": "Ejecutar App de pacientes",
             "type": "python",
             "request": "launch",
-            "program": "presentacion.consola",
+            "module": "presentacion.Consola",
             "console": "integratedTerminal"
         }
     ]

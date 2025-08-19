@@ -11,7 +11,7 @@ class LogicaPacientes:
             return "Todos los campos son obligatorios."
         if paciente.fecha_nacimiento >= date.today():
             return "La fecha de nacimiento no puede ser futura."
-        self.paciente_dao.guardar_paciente(paciente)
+        self.paciente_dao.agregar_paciente(paciente)
         return "Paciente registrado exitosamente."
     
     def consultar_pacientes(self) -> list[Paciente]:
